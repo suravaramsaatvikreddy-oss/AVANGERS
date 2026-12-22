@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#1A0004"
+    android:fitsSystemWindows="true">
+
+    <LinearLayout
+        android:id="@+id/shaker"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:gravity="center"
+        android:orientation="vertical"
+        android:padding="28dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:fontFamily="sans-serif-condensed"
+            android:gravity="center"
+            android:text="AVENGERS,\nASSEMBLE!"
+            android:textColor="@color/red"
+            android:textSize="46sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/caller"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:paddingTop="20dp"
+            android:paddingBottom="40dp"
+            android:textSize="22sp" />
+
+        <Button android:id="@+id/omw" style="@style/Hud" android:text="I\'m On My Way" />
+        <Button android:id="@+id/suiting" style="@style/Hud" android:text="Suiting Up" />
+        <Button android:id="@+id/dismiss" style="@style/Hud" android:text="Silence" />
+    </LinearLayout>
+</FrameLayout>

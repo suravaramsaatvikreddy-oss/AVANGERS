@@ -1,0 +1,29 @@
+<resources>
+    <color name="black">#000000</color>
+    <color name="cyan">#29F0FF</color>
+    <color name="red">#FF2D46</color>
+    <color name="white">#F2FBFF</color>
+    <color name="dim">#7E98A3</color>
+    <string name="calling">%1$s is calling the squad</string>
+    <string name="empty_log">No calls yet. Tap ASSEMBLE to start one.</string>
+
+    <style name="Theme.Assemble" parent="Theme.AppCompat.NoActionBar">
+        <item name="android:windowBackground">@color/black</item>
+        <item name="android:statusBarColor">@color/black</item>
+        <item name="android:navigationBarColor">@color/black</item>
+        <item name="android:textColor">@color/white</item>
+        <item name="android:textColorHint">@color/dim</item>
+        <item name="colorAccent">@color/cyan</item>
+    </style>
+
+    <style name="Hud">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">56dp</item>
+        <item name="android:layout_marginTop">10dp</item>
+        <item name="android:background">@drawable/btn_hud</item>
+        <item name="android:textColor">@color/cyan</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:fontFamily">sans-serif-condensed-medium</item>
+    </style>
+</resources>

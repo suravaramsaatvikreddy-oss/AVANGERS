@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/black"
+    android:fillViewport="true"
+    android:fitsSystemWindows="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:fontFamily="sans-serif-condensed"
+            android:gravity="center"
+            android:text="AVENGERS ASSEMBLE"
+            android:textSize="26sp"
+            android:textStyle="bold" />
+
+        <LinearLayout
+            android:id="@+id/setup"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingTop="32dp">
+
+            <EditText
+                android:id="@+id/callsign"
+                android:layout_width="match_parent"
+                android:layout_height="56dp"
+                android:hint="Callsign (your name)"
+                android:importantForAutofill="no"
+                android:inputType="textCapWords"
+                android:maxLength="24" />
+
+            <EditText
+                android:id="@+id/code"
+                android:layout_width="match_parent"
+                android:layout_height="56dp"
+                android:hint="Squad code (same for everyone)"
+                android:importantForAutofill="no"
+                android:inputType="textNoSuggestions" />
+
+            <Button android:id="@+id/save" style="@style/Hud" android:text="Join squad" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/hud"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/status"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:paddingTop="6dp" />
+
+            <Button
+                android:id="@+id/assemble"
+                android:layout_width="260dp"
+                android:layout_height="260dp"
+                android:layout_gravity="center"
+                android:layout_marginTop="28dp"
+                android:layout_marginBottom="28dp"
+                android:background="@drawable/reactor"
+                android:fontFamily="sans-serif-condensed"
+                android:text="ASSEMBLE"
+                android:textColor="@color/white"
+                android:textSize="30sp"
+                android:textStyle="bold" />
+
+            <Button android:id="@+id/omw" style="@style/Hud" android:text="I\'m On My Way" />
+            <Button android:id="@+id/suiting" style="@style/Hud" android:text="Suiting Up" />
+
+            <TextView
+                android:id="@+id/log"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:lineSpacingExtra="6dp"
+                android:paddingTop="24dp"
+                android:paddingBottom="16dp"
+                android:textColor="@color/dim" />
+
+            <Button android:id="@+id/fullscreen" style="@style/Hud" android:text="Allow full-screen alerts" />
+            <Button android:id="@+id/battery" style="@style/Hud" android:text="Stop battery saver closing the app" />
+            <Button android:id="@+id/edit" style="@style/Hud" android:text="Change callsign or squad" />
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>
